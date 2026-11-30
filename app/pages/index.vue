@@ -27,8 +27,8 @@ const {
   default: () => [],
 })
 
-// 2. Client Blob Composable for programmatic upload & progress
-const { upload, isUploading, progress } = useBlob("/api/images/upload", {
+// 2. Client Upload Composable for programmatic upload & progress
+const { upload, isUploading, progress } = useUpload("/api/images/upload", {
   accept: "image/*",
 })
 
