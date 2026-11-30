@@ -205,8 +205,8 @@ importers:
         specifier: npm:nuxt-nightly@^5.0.0-2611292337-e34e7e4
         version: nuxt-nightly@5.0.0-2611292337-e34e7e4(@oxc-project/types@0.160.0)(@voidzero-dev/vite-plus-core@8.3.8001(esbuild@0.28.2)(jiti@2.7.0)(typescript@5.9.2))(acorn@8.19.0)(confbox@0.3.2)(dotenv@16.3.1)(esbuild@0.28.2)(giget@3.3.1)(jiti@2.7.0)(lightningcss@1.33.0)(mlly@1.8.2)(nuxt-nightly@5.0.0-2611292337-e34e7e4)(oxlint@1.94.0(vite-plus@1.8.0(@vitest/ui@5.1.1)(esbuild@0.28.2)(jiti@2.7.0)(typescript@5.9.2)))(rolldown@1.3.4)(typescript@5.9.2)(vue-router@5.5.3(@voidzero-dev/vite-plus-core@8.3.8001(esbuild@0.28.2)(jiti@2.7.0)(typescript@5.9.2))(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(vue@3.5.46(typescript@5.9.2)))(vue@3.5.46(typescript@5.9.2))
       qarpeo:
-        specifier: ^0.4.19
-        version: 0.4.19(@nuxt/schema-nightly@5.0.0-2611292337-e34e7e4)(@nuxt/ui@4.13.1(03b097a01e252bd502d79f420f29354c))(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(@tiptap/starter-kit@3.35.1)(@tiptap/vue-3@3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@5.9.2)))(confbox@0.3.2)(dotenv@16.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.3.4)(unplugin@3.7.0(@voidzero-dev/vite-plus-core@8.3.8001(esbuild@0.28.2)(jiti@2.7.0)(typescript@5.9.2))(esbuild@0.28.2)(rolldown@1.3.4))(vitest@5.1.1)
+        specifier: ^0.4.20
+        version: 0.4.20(@nuxt/schema-nightly@5.0.0-2611292337-e34e7e4)(@nuxt/ui@4.13.1(03b097a01e252bd502d79f420f29354c))(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(@tiptap/starter-kit@3.35.1)(@tiptap/vue-3@3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@5.9.2)))(confbox@0.3.2)(dotenv@16.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.3.4)(unplugin@3.7.0(@voidzero-dev/vite-plus-core@8.3.8001(esbuild@0.28.2)(jiti@2.7.0)(typescript@5.9.2))(esbuild@0.28.2)(rolldown@1.3.4))(vitest@5.1.1)
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -3140,8 +3140,8 @@ packages:
   prosemirror-view@1.44.0:
     resolution: {integrity: sha512-Ga7889C0DYI1AI0zzgXBNVElPRLh6B2+K87XLjza90Bm/02XyEGXUr0gnla+Oefv7krvo3VIUDwM+YHKU9xGxg==}
 
-  qarpeo@0.4.19:
-    resolution: {integrity: sha512-5Eo+RQvwQsus/QmlHTMoXtQ1CLeM4FDvvWgyaesArqJqnYTf2W9jLgcXG109ZVd4e/zAlw8Zypkjhhmg2v/qUw==}
+  qarpeo@0.4.20:
+    resolution: {integrity: sha512-FCrdSFFFhBEnhqEAfryTp5JpXLbEWif2okPvQ1iG1CmhMex7wqx5DV7X1P9S3fmXCy/C2nDoVq9vZX7mJ76x5g==}
     hasBin: true
     peerDependencies:
       '@better-auth/drizzle-adapter': '>=1.7.0'
@@ -6775,7 +6775,7 @@ snapshots:
       prosemirror-state: 1.4.4
       prosemirror-transform: 1.12.7
 
-  qarpeo@0.4.19(@nuxt/schema-nightly@5.0.0-2611292337-e34e7e4)(@nuxt/ui@4.13.1(03b097a01e252bd502d79f420f29354c))(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(@tiptap/starter-kit@3.35.1)(@tiptap/vue-3@3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@5.9.2)))(confbox@0.3.2)(dotenv@16.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.3.4)(unplugin@3.7.0(@voidzero-dev/vite-plus-core@8.3.8001(esbuild@0.28.2)(jiti@2.7.0)(typescript@5.9.2))(esbuild@0.28.2)(rolldown@1.3.4))(vitest@5.1.1):
+  qarpeo@0.4.20(@nuxt/schema-nightly@5.0.0-2611292337-e34e7e4)(@nuxt/ui@4.13.1(03b097a01e252bd502d79f420f29354c))(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(@tiptap/starter-kit@3.35.1)(@tiptap/vue-3@3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@5.9.2)))(confbox@0.3.2)(dotenv@16.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.3.4)(unplugin@3.7.0(@voidzero-dev/vite-plus-core@8.3.8001(esbuild@0.28.2)(jiti@2.7.0)(typescript@5.9.2))(esbuild@0.28.2)(rolldown@1.3.4))(vitest@5.1.1):
     dependencies:
       '@nuxt/kit': '@nuxt/kit-nightly@5.0.0-2611292337-e34e7e4(@nuxt/schema-nightly@5.0.0-2611292337-e34e7e4)(confbox@0.3.2)(dotenv@16.3.1)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.3.4)(unplugin@3.7.0(@voidzero-dev/vite-plus-core@8.3.8001(esbuild@0.28.2)(jiti@2.7.0)(typescript@5.9.2))(esbuild@0.28.2)(rolldown@1.3.4))'
       citty: 0.2.2
